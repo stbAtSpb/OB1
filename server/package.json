@@ -1,0 +1,17 @@
+{
+  "name": "ob1-server-local",
+  "version": "1.0.0",
+  "description": "Open Brain MCP server — local mode (PostgreSQL + local embeddings)",
+  "type": "module",
+  "scripts": {
+    "start": "node index-local.js",
+    "dev": "node --watch index-local.js"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.13.0",
+    "@modelcontextprotocol/sdk": "^1.24.3",
+    "hono": "^4.9.2",
+    "pg": "^8.13.0",
+    "zod": "^3.24.0"
+  }
+}
